@@ -26,6 +26,9 @@
 
 ## 📚 Featured Repositories
 
+### 🤖 AI Skills Toolkit
+- [pm-ai-skills](https://github.com/Yoyogithup/pm-ai-skills) - 🧰 产品经理的 AI 技能工具箱，包含 PRD 撰写、问卷生成、绩效自评等实用技能
+
 ### 🎓 Product Management Resources
 - [awesome-product-management](https://github.com/Yoyogithup/awesome-product-management) - 🚀 PM 资源和学习材料合集
 - [pm-skills-zh](https://github.com/Yoyogithup/pm-skills-zh) - 📖 65个产品经理核心技能
@@ -36,7 +39,8 @@
 - [skills-communicate-using-markdown](https://github.com/Yoyogithup/skills-communicate-using-markdown) - ✍️ Markdown 沟通技巧练习
 
 ### 📊 Research & Analysis
-> 📌 Coming Soon - 产品调研文档和竞品分析案例
+- [product-insights](https://github.com/Yoyogithup/product-insights) - 📌 产品洞察与调研分析
+- [pm-playbook](https://github.com/Yoyogithup/pm-playbook) - 📘 产品经理方法手册
 
 ## 🔧 Tech Stack
 
